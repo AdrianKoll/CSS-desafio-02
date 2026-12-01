@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chatterbox: o lugar para conversar com sua comunidade por texto, voz e vídeo.">
+  <title>Chatterbox | Converse, jogue e fique junto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Chatterbox, ir para o início">
+        <span class="logo__mark" aria-hidden="true">💬</span> Chatterbox
+      </a>
+
+      <!-- Menu hambúrguer sem JavaScript (checkbox hack) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+      <label for="menu-toggle" class="menu-button" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#recursos">Recursos</a></li>
+          <li><a href="#comunidades">Comunidades</a></li>
+          <li><a href="#seguranca">Segurança</a></li>
+          <li><a href="#baixar">Baixar</a></li>
+        </ul>
+        <a href="#baixar" class="btn btn--light">Abrir no navegador</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Um lugar para <span class="highlight">conversar</span> e pertencer</h1>
+          <p>
+            Do clube de estudos ao grupo de jogos: crie sua comunidade com texto, voz
+            e vídeo em um só lugar, sem complicação e com privacidade.
+          </p>
+          <div class="hero__actions">
+            <a href="#baixar" class="btn">⬇ Baixar para Windows</a>
+            <a href="#recursos" class="btn btn--dark">Conhecer recursos</a>
+          </div>
+        </div>
+
+        <!-- Mockup de chat feito só com CSS -->
+        <div class="mockup" aria-hidden="true">
+          <aside class="mockup__servers">
+            <span class="dot dot--1"></span>
+            <span class="dot dot--2"></span>
+            <span class="dot dot--3"></span>
+          </aside>
+          <aside class="mockup__channels">
+            <p># geral</p>
+            <p># dicas-python</p>
+            <p># projetos</p>
+            <p class="voice">🔊 sala de estudo</p>
+          </aside>
+          <div class="mockup__chat">
+            <div class="msg"><span class="avatar avatar--a">A</span><div><b>Ana</b><p>Subi a API no Docker 🎉</p></div></div>
+            <div class="msg"><span class="avatar avatar--b">L</span><div><b>Lucas</b><p>Manda o repositório!</p></div></div>
+            <div class="msg"><span class="avatar avatar--c">M</span><div><b>Marina</b><p>Bora revisar juntos às 20h?</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECURSOS (blocos alternados: coluna no mobile, lado a lado no desktop) -->
+    <section class="section" id="recursos">
+      <div class="container">
+
+        <article class="feature">
+          <div class="feature__art feature__art--blue" aria-hidden="true">🎙️</div>
+          <div class="feature__text">
+            <h2>Voz que não tira você do jogo</h2>
+            <p>Entre e saia de salas de voz com um clique, converse com baixa latência e mantenha a conversa de texto ao lado.</p>
+          </div>
+        </article>
+
+        <article class="feature feature--reverse">
+          <div class="feature__art feature__art--green" aria-hidden="true">🎥</div>
+          <div class="feature__text">
+            <h2>Compartilhe a tela com a turma</h2>
+            <p>Mostre seu código, sua partida ou sua apresentação para quem estiver na sala, em alta qualidade.</p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature__art feature__art--pink" aria-hidden="true">🧩</div>
+          <div class="feature__text">
+            <h2>Canais do seu jeito</h2>
+            <p>Organize por assunto, defina cargos e permissões e deixe cada comunidade com a sua cara.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- COMUNIDADES -->
+    <section class="section section--alt" id="comunidades">
+      <div class="container">
+        <h2 class="section__title">Tem comunidade para todo mundo</h2>
+        <ul class="tiles">
+          <li class="tile">🎮 <strong>Games</strong><span>Times, campeonatos e squads</span></li>
+          <li class="tile">📚 <strong>Estudos</strong><span>Grupos de revisão e mentorias</span></li>
+          <li class="tile">🎨 <strong>Arte</strong><span>Portfólios e feedbacks</span></li>
+          <li class="tile">💻 <strong>Programação</strong><span>Projetos e code review</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SEGURANÇA -->
+    <section class="section" id="seguranca">
+      <div class="container container--narrow center">
+        <h2 class="section__title">Seguro por padrão</h2>
+        <p class="lead">Ferramentas de moderação, filtros de conteúdo e controle total de quem entra na sua comunidade. Você decide as regras.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="baixar">
+      <div class="container center">
+        <h2>Pronto para começar?</h2>
+        <p>Baixe o app ou use direto no navegador.</p>
+        <div class="hero__actions hero__actions--center">
+          <a href="#" class="btn btn--light">⬇ Baixar agora</a>
+          <a href="#" class="btn btn--dark">Abrir no navegador</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="logo"><span class="logo__mark" aria-hidden="true">💬</span> Chatterbox</p>
+        <p class="muted">Projeto fictício para o Desafio de Responsividade da DIO.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <h3>Produto</h3>
+        <ul><li><a href="#recursos">Recursos</a></li><li><a href="#baixar">Baixar</a></li></ul>
+      </nav>
+      <nav aria-label="Links da empresa">
+        <h3>Autor</h3>
+        <ul><li><a href="https://github.com/AdrianKoll" target="_blank" rel="noopener">GitHub</a></li></ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
